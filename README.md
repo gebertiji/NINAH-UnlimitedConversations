@@ -1,5 +1,4 @@
 # NINAH-UnlimitedConversations
-# NINAH-UnlimitedConversations
 
 ## Unlimited Conversations v0.1.2 (Experimental)
 
